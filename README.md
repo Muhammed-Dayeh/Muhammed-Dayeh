@@ -17,7 +17,7 @@
 
 I design, architect, and ship **production-ready web applications, cross-platform mobile apps, and AI-powered products** — from relational database design and API architecture to polished UI/UX and cloud deployment.
 
-- 🚀 Building scalable **Next.js / TypeScript / PostgreSQL** platforms and **React Native / Flutter** mobile apps
+- 🚀 Building scalable **Next.js / TypeScript / NestJS / Express / PostgreSQL** platforms and **React Native / Flutter** mobile apps
 - 🤖 Engineering **AI-powered workflows, LLM integrations, and custom prompt engineering** solutions
 - 🌍 Experienced shipping **multilingual (EN / AR / TR)** products with seamless RTL/LTR support
 - 💼 Available for **Remote Full-Time Software Engineering roles** and **Freelance / Contract projects**
@@ -50,6 +50,8 @@ I design, architect, and ship **production-ready web applications, cross-platfor
 **Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
